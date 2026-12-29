@@ -1,0 +1,92 @@
+@media(max-width:1199px) {
+    .my-nav li a {       
+        margin: 13px !important;
+    }
+    .carousel-caption {       
+        left: 6% !important;       
+    }
+    .carousel-caption h5 {        
+        font-size: 50px !important;       
+    }
+    .carousel-caption p {     
+        font-size: 14px !important;        
+    }
+}
+@media(max-width:991px){
+    .mid {       
+      top: 81px !important;       
+    }
+    .navbar-toggler{
+        background: #fff;
+    }
+    .carousel-caption h5 {
+        font-size: 30px !important;
+    }
+    .carousel-caption {      
+        width: 669px !important;
+    }
+    .button-28 {        
+        width: 125px !important;        
+        padding: 14px !important;        
+    }
+    .box{
+        margin-bottom: 15px !important;
+    }
+    .hdng {       
+        font-size: 25px !important;        
+    }
+    .lft-items {       
+        border: none !important;       
+    }
+    
+    .rt-items a, .lft-items a  {
+        line-height: 0 !important;
+    }
+    .menu img{
+        width:90px !important;
+        height:90px !important;
+    }
+}
+@media(max-width:768px){
+    .menu p {      
+        font-size: 14px !important;
+      
+    }
+}
+@media(max-width:575px){
+    .hdng {
+        font-size: 16px !important;
+    }
+    .navbar-brand img {
+        width: 279px !important;
+    }
+    .smallhd {       
+        font-size: 16px !important;       
+        letter-spacing: 2px !important;        
+    }
+    .menu p {      
+        font-size: 12px !important;      
+    }
+    .white-hd {    
+    font-size: 23px !important;   
+  }
+}
+@media(max-width:480px){
+    .navbar-brand img {
+        width: 229px !important;
+    }
+    .foot_logo img {
+        width: 300px !important;
+    }
+}
+@media(max-width:360px){
+
+}
+@media(max-width:320px){
+    .foot_logo img {
+        width: 213px !important;
+    }
+    .navbar-brand img {
+        width: 200px !important;
+    }
+}

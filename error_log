@@ -1,0 +1,89 @@
+[27-Aug-2025 09:52:13 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Wed, 27 A...', '<b>Name :</b> C...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[15-Nov-2025 06:27:55 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sat, 15 N...', '<b>Name :</b> A...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[15-Nov-2025 06:28:07 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sat, 15 N...', '<b>Name :</b> A...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[25-May-2026 15:36:41 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Mon, 25 M...', '<b>Name :</b> D...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[09-Jun-2026 19:19:41 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Tue, 9 Ju...', '<b>Name :</b> Y...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[11-Jun-2026 06:24:39 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Thu, 11 J...', '<b>Name :</b> O...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[08-Aug-2026 13:56:47 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Sat, 8 Au...', '<b>Name :</b> N...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[18-Aug-2026 05:54:11 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Tue, 18 A...', '<b>Name :</b> M...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[09-Sep-2026 00:29:46 UTC] PHP Warning:  Undefined array key "mob_no" in /home3/balajiengineerin/public_html/mail_validation.php on line 23
+[09-Sep-2026 00:29:47 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Wed, 9 Se...', '<b>Name :</b> J...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[21-Sep-2026 09:28:32 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Mon, 21 S...', '<b>Name :</b> J...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
+[12-Nov-2026 14:02:49 UTC] PHP Fatal error:  Uncaught PHPMailer\PHPMailer\Exception: SMTP Error: Could not authenticate. in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php:2212
+Stack trace:
+#0 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(2019): PHPMailer\PHPMailer\PHPMailer->smtpConnect(Array)
+#1 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1678): PHPMailer\PHPMailer\PHPMailer->smtpSend('Date: Thu, 12 N...', '<b>Name :</b> D...')
+#2 /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php(1516): PHPMailer\PHPMailer\PHPMailer->postSend()
+#3 /home3/balajiengineerin/public_html/mail_validation.php(26): PHPMailer\PHPMailer\PHPMailer->send()
+#4 {main}
+  thrown in /home3/balajiengineerin/public_html/phpmailer/src/PHPMailer.php on line 2212
